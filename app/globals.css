@@ -1,0 +1,175 @@
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --fg: #0b1220;
+  --muted: rgba(11, 18, 32, 0.65);
+
+  --card: #ffffff;
+  --card2: rgba(11, 18, 32, 0.04);
+
+  --border: rgba(11, 18, 32, 0.14);
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.1);
+
+  --primary: #2563eb;
+  --primaryFg: #ffffff;
+
+  --danger: #dc2626;
+  --success: #059669;
+
+  --focus: rgba(37, 99, 235, 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1220;
+    --fg: #e5e7eb;
+    --muted: rgba(229, 231, 235, 0.7);
+
+    --card: #0f172a;
+    --card2: rgba(229, 231, 235, 0.06);
+
+    --border: rgba(229, 231, 235, 0.14);
+    --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+
+    --primary: #60a5fa;
+    --primaryFg: #0b1220;
+
+    --danger: #f87171;
+    --success: #34d399;
+
+    --focus: rgba(96, 165, 250, 0.35);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Noto Sans JP",
+    "Hiragino Kaku Gothic ProN",
+    "Yu Gothic",
+    sans-serif;
+}
+
+a {
+  color: var(--fg);
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.header {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.headerInner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.nav a {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.brand {
+  font-weight: 900;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.card {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: var(--shadow);
+}
+
+.cardFlat {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.input,
+.select {
+  padding: 10px 12px;
+  background: var(--card);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+}
+
+.input:focus,
+.select:focus {
+  box-shadow: 0 0 0 4px var(--focus);
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+.button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--fg);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.buttonPrimary {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0);
+  background: var(--primary);
+  color: var(--primaryFg);
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card2);
+  color: var(--fg);
+  font-size: 12px;
+  font-weight: 800;
+}
